@@ -1,0 +1,10 @@
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# dependencies / builds (not needed for this project, just in case)
+node_modules/
+dist/
+build/
