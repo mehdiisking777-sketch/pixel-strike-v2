@@ -533,15 +533,20 @@ for(const ty of ['drone','weaver','dart','tank','kamikaze','satellite','minelaye
 
 /* ---------------- Levels ---------------- */
 const LEVELS = [
-  { name:'DEEP SPACE',    bg:['#0b0620','#070a1e','#04050d'], neb:['rgba(124,58,237,0.16)','rgba(8,145,178,0.13)','rgba(190,24,93,0.10)','rgba(34,211,238,0.08)'], hazard:'none',      weights:{drone:5,weaver:3,dart:0,tank:0,kamikaze:0,satellite:0,minelayer:0,carrier:0,blinker:0}, music:{bpm:132, roots:[45,41,48,43], q:[0,1,1,1], bassPat:[0,3,6,8,11,14], arpPat:[0,1,2,1,0,2,1,2], arpEvery:2} },
-  { name:'ASTEROID BELT', bg:['#160b06','#120a06','#0a0503'], neb:['rgba(249,115,22,0.12)','rgba(120,53,15,0.18)','rgba(234,179,8,0.07)','rgba(100,116,139,0.10)'], hazard:'asteroids', weights:{drone:4,weaver:3,dart:3,tank:0,kamikaze:1,satellite:0,minelayer:0,carrier:0,blinker:0}, music:{bpm:138, roots:[50,46,53,48], q:[0,1,1,1], bassPat:[0,2,4,6,8,10,12,14], arpPat:[0,1,2,1,0,2,1,2], arpEvery:2} },
-  { name:'ION NEBULA',    bg:['#04140f','#061a14','#030a08'], neb:['rgba(45,212,191,0.14)','rgba(34,197,94,0.12)','rgba(8,145,178,0.14)','rgba(163,230,53,0.07)'], hazard:'asteroids', weights:{drone:3,weaver:3,dart:3,tank:2,kamikaze:2,satellite:1,minelayer:0,carrier:0,blinker:1}, music:{bpm:126, roots:[52,48,55,50], q:[0,1,1,1], bassPat:[0,3,6,8,11,14], arpPat:[0,2,1,2,0,1,2,1], arpEvery:4} },
-  { name:'ALIEN HIVE',    bg:['#12041c','#0d0316','#07020d'], neb:['rgba(168,85,247,0.16)','rgba(132,204,22,0.10)','rgba(217,70,239,0.10)','rgba(74,222,128,0.08)'], hazard:'asteroids', weights:{drone:3,weaver:4,dart:3,tank:2,kamikaze:2,satellite:1,minelayer:1,carrier:1,blinker:1}, music:{bpm:142, roots:[55,51,58,53], q:[0,1,1,1], bassPat:[0,2,4,6,8,10,12,14], arpPat:[0,1,2,2,1,2,1,0], arpEvery:1} },
-  { name:'VOID CORE',     bg:['#1a0308','#12020a','#0a0104'], neb:['rgba(239,68,68,0.14)','rgba(124,58,237,0.14)','rgba(249,115,22,0.08)','rgba(15,23,42,0.20)'], hazard:'asteroids', weights:{drone:3,weaver:3,dart:4,tank:3,kamikaze:3,satellite:2,minelayer:1,carrier:1,blinker:2}, music:{bpm:150, roots:[45,45,41,52], q:[0,0,1,1], bassPat:[0,2,4,6,8,10,12,14], arpPat:[2,1,0,1,2,1,0,1], arpEvery:2} },
-  { name:'CRYO DRIFT',    bg:['#06121f','#081a2b','#040a12'], neb:['rgba(125,211,252,0.14)','rgba(224,242,254,0.10)','rgba(56,189,248,0.12)','rgba(148,163,184,0.10)'], hazard:'none', drift:true, weights:{drone:3,weaver:3,dart:4,tank:2,kamikaze:3,satellite:2,minelayer:1,carrier:1,blinker:2}, music:{bpm:120, roots:[48,44,51,46], q:[0,1,1,1], bassPat:[0,3,6,8,11,14], arpPat:[0,2,1,0,2,1,0,2], arpEvery:4} },
-  { name:'SOLAR FORGE',   bg:['#1c0a02','#160602','#0d0301'], neb:['rgba(249,115,22,0.16)','rgba(239,68,68,0.12)','rgba(250,204,21,0.08)','rgba(120,53,15,0.16)'], hazard:'geysers', weights:{drone:3,weaver:3,dart:4,tank:4,kamikaze:3,satellite:2,minelayer:2,carrier:2,blinker:2}, music:{bpm:146, roots:[50,50,46,45], q:[0,0,1,0], bassPat:[0,2,4,6,8,10,12,14], arpPat:[0,1,2,1,2,1,0,1], arpEvery:2} }
+  { name:'DEEP SPACE',    bg:['#0b0620','#070a1e','#04050d'], neb:['rgba(124,58,237,0.16)','rgba(8,145,178,0.13)','rgba(190,24,93,0.10)','rgba(34,211,238,0.08)'], hazard:'none',      weights:{drone:5,weaver:3,dart:0,tank:0,kamikaze:0,satellite:0,minelayer:0,carrier:0,blinker:0}, music:{ bpm:136, mode:'minor', roots:[45,41,43,44], kick:[0,7,10], snare:[8], hat:'triplet', bass:[0,7,10,14], bassSlide:true, stab:[3,11], lead:[0,4,7,11] } },
+  { name:'ASTEROID BELT', bg:['#160b06','#120a06','#0a0503'], neb:['rgba(249,115,22,0.12)','rgba(120,53,15,0.18)','rgba(234,179,8,0.07)','rgba(100,116,139,0.10)'], hazard:'asteroids', weights:{drone:4,weaver:3,dart:3,tank:0,kamikaze:1,satellite:0,minelayer:0,carrier:0,blinker:0}, music:{ bpm:142, mode:'phrygian', roots:[50,46,48,49], kick:[0,3,8,11], snare:[8], hat:'triplet', openHat:[15], bass:[0,3,8,11], bassSlide:true, stab:[5,13], lead:[0,3,7,10] } },
+  { name:'ION NEBULA',    bg:['#04140f','#061a14','#030a08'], neb:['rgba(45,212,191,0.14)','rgba(34,197,94,0.12)','rgba(8,145,178,0.14)','rgba(163,230,53,0.07)'], hazard:'asteroids', weights:{drone:3,weaver:3,dart:3,tank:2,kamikaze:2,satellite:1,minelayer:0,carrier:0,blinker:1}, music:{ bpm:128, mode:'minor', roots:[52,48,50,51], kick:[0,6,8], snare:[8], hat:'sixteenth', bass:[0,6,8,14], bassSlide:false, stab:[2,10,14], lead:[0,5,7,12] } },
+  { name:'ALIEN HIVE',    bg:['#12041c','#0d0316','#07020d'], neb:['rgba(168,85,247,0.16)','rgba(132,204,22,0.10)','rgba(217,70,239,0.10)','rgba(74,222,128,0.08)'], hazard:'asteroids', weights:{drone:3,weaver:4,dart:3,tank:2,kamikaze:2,satellite:1,minelayer:1,carrier:1,blinker:1}, music:{ bpm:148, mode:'harmonic', roots:[55,51,53,54], kick:[0,4,7,12], snare:[8,14], hat:'triplet', openHat:[7], bass:[0,4,7,12], bassSlide:true, stab:[3,9,11], lead:[0,2,5,9,12] } },
+  { name:'VOID CORE',     bg:['#1a0308','#12020a','#0a0104'], neb:['rgba(239,68,68,0.14)','rgba(124,58,237,0.14)','rgba(249,115,22,0.08)','rgba(15,23,42,0.20)'], hazard:'asteroids', weights:{drone:3,weaver:3,dart:4,tank:3,kamikaze:3,satellite:2,minelayer:1,carrier:1,blinker:2}, music:{ bpm:154, mode:'minor', roots:[45,45,41,40], kick:[0,3,6,10,13], snare:[8,15], hat:'triplet', openHat:[6], bass:[0,3,6,10,13], bassSlide:true, stab:[2,5,12], lead:[0,1,4,8,11] } },
+  { name:'CRYO DRIFT',    bg:['#06121f','#081a2b','#040a12'], neb:['rgba(125,211,252,0.14)','rgba(224,242,254,0.10)','rgba(56,189,248,0.12)','rgba(148,163,184,0.10)'], hazard:'none', drift:true, weights:{drone:3,weaver:3,dart:4,tank:2,kamikaze:3,satellite:2,minelayer:1,carrier:1,blinker:2}, music:{ bpm:118, mode:'minor', roots:[48,44,46,47], kick:[0,8], snare:[8], hat:'sixteenth', bass:[0,8,12], bassSlide:false, stab:[4,12], lead:[0,3,7,14] } },
+  { name:'SOLAR FORGE',   bg:['#1c0a02','#160602','#0d0301'], neb:['rgba(249,115,22,0.16)','rgba(239,68,68,0.12)','rgba(250,204,21,0.08)','rgba(120,53,15,0.16)'], hazard:'geysers', weights:{drone:3,weaver:3,dart:4,tank:4,kamikaze:3,satellite:2,minelayer:2,carrier:2,blinker:2}, music:{ bpm:150, mode:'phrygian', roots:[50,50,46,45], kick:[0,2,6,8,12], snare:[8,14], hat:'triplet', openHat:[13], bass:[0,2,6,8,12], bassSlide:true, stab:[3,7,11,15], lead:[0,2,6,9,13] } }
 ];
-const BOSS_MUSIC = { bpm:152, roots:[45,45,41,40], q:[0,0,1,1], bassPat:[0,2,4,6,8,10,12,14], arpPat:[0,1,2,1,0,2,1,2], arpEvery:2 };
+/* Boss theme: halftime trap, minor, 808 slides + rolling hats */
+const BOSS_MUSIC = {
+  bpm:140, mode:'minor', roots:[41,41,39,38],
+  kick:[0,6,10], snare:[8], hat:'triplet', openHat:[14],
+  bass:[0,6,10,12], bassSlide:true, stab:[2,9], lead:[0,3,6,10,13]
+};
 
 const DIFF = {
   easy:   { bs:0.8,  es:0.85, budget:0.8,  lives:1 },
@@ -654,13 +659,26 @@ const AU = {
   startMusic(){
     this.step = 0;
     this.nextTime = this.ctx.currentTime + 0.1;
+    if(this.bossMusic) this.bossMusic = false;
     if(this.timer) clearInterval(this.timer);
-    this.timer = setInterval(()=>this.tick(), 25);
+    this.timer = setInterval(()=>this.musicTick(), 25);
   },
   stopMusic(){ if(this.timer){ clearInterval(this.timer); this.timer = null; } },
-  tick(){
+
+  /* Switch to a new section/level theme with a short fade */
+  setTheme(mus){
+    this._pendingTheme = mus;
+  },
+  musicTick(){
     if(!this.ctx) return;
-    const mus = this.bossMode ? BOSS_MUSIC : LEVELS[level-1].music;
+    const mus = this.bossMode ? BOSS_MUSIC : (this._theme || LEVELS[level-1].music);
+    if(this._pendingTheme && this._pendingTheme !== this._theme){
+      this._theme = this._pendingTheme;
+      this._pendingTheme = null;
+      this.step = 0;
+      return;
+    }
+    if(!this._theme) this._theme = mus;
     const spb = 60 / mus.bpm / 4;
     while(this.nextTime < this.ctx.currentTime + 0.14){
       this.schedule(this.step, this.nextTime, mus);
@@ -669,29 +687,104 @@ const AU = {
     }
   },
   mf(m){ return 440 * Math.pow(2, (m-69)/12); },
+
+  /* ---- Trap-style music engine ----
+     808 sub with pitch slides, triplet/quintuplet hats, halftime snares,
+     detuned dark stabs, and a minor/mode-aware harmony bed.
+     All patterns are original: 16-step grids per bar, 4-bar progressions.  */
   schedule(step, t, mus){
     const bar = Math.floor(step/16), s = step % 16;
-    const root = mus.roots[bar];
-    const third = mus.q[bar] === 0 ? 3 : 4;
-    const chord = [root+12, root+12+third, root+19];
+    const root = mus.roots[bar % mus.roots.length];
+    const mode = mus.mode || 'minor';
     const inten = this.bossMode ? 2 : this.intensity;
 
-    if(s % 4 === 0) this.tone({freq:150, slide:42, dur:0.12, type:'sine', vol:0.5, time:t});
-    if(s === 4 || s === 12) this.noise({dur:0.09, vol:0.16, ffreq:1800, time:t});
-    if(s % 4 === 2 || (inten >= 1 && s % 2 === 1)) this.noise({dur:0.03, vol:0.07, ffreq:7000, ftype:'highpass', time:t});
+    // chord intervals per mode
+    const MODES = {
+      minor:    [0,3,7,10],
+      phrygian: [0,1,7,8],
+      harmonic: [0,3,7,11],
+      dorian:   [0,3,7,9]
+    };
+    const iv = MODES[mode] || MODES.minor;
 
-    if(mus.bassPat.indexOf(s) !== -1){
-      const oct = (s === 6 || s === 14) ? 12 : 0;
-      this.tone({freq:this.mf(root+oct), dur:0.11, type:'square', vol:0.16, time:t});
+    /* --- 808 kick + sub bass --- */
+    if(mus.kick.indexOf(s) !== -1){
+      // 808: long sine with fast pitch drop, plus a click transient
+      this.eightOhEight(t, this.mf(root - 12), 0.42);
     }
-    if(inten >= 1 && s % mus.arpEvery === 0){
-      const pat = mus.arpPat;
-      const n = chord[pat[Math.floor(s/mus.arpEvery) % 8]] + 12;
-      this.tone({freq:this.mf(n), dur:0.09, type:'triangle', vol:0.13, time:t});
+    if(mus.bass.indexOf(s) !== -1){
+      const oct = (s === 0) ? 0 : (s % 8 === 0 ? 0 : 0);
+      const note = root + oct;
+      this.tone({
+        freq: this.mf(note), dur: 0.30, type:'sawtooth', vol:0.10,
+        art:false, time:t
+      });
+      // detuned second voice for width
+      this.tone({
+        freq: this.mf(note) * 1.005, dur: 0.28, type:'square', vol:0.045,
+        art:false, time:t
+      });
     }
-    if(inten >= 2 && s % 8 === 4){
-      this.tone({freq:this.mf(chord[2]+24), dur:0.14, type:'square', vol:0.05, time:t});
+
+    /* --- halftime snare / clap --- */
+    if(mus.snare && mus.snare.indexOf(s) !== -1){
+      this.noise({bus:this.musicBus, dur:0.14, vol:0.19, ffreq:1900, ftype:'bandpass', time:t});
+      this.noise({bus:this.musicBus, dur:0.05, vol:0.10, ffreq:5200, ftype:'highpass', time:t});
+      this.tone({freq:190, slide:120, dur:0.07, type:'triangle', vol:0.10, time:t});
     }
+
+    /* --- hats: triplet rolls, sixteenths, or open accents --- */
+    if(mus.hat === 'triplet'){
+      // 3 hats per beat => 12 per bar, plus 32nd rolls when intense
+      if(s % 4 === 0 || s % 4 === 2 || s % 4 === 3) this.noise({bus:this.musicBus, dur:0.022, vol:0.055, ffreq:8000, ftype:'highpass', time:t});
+      if(s % 4 === 1 && inten >= 1) this.noise({bus:this.musicBus, dur:0.018, vol:0.040, ffreq:9000, ftype:'highpass', time:t});
+      if(inten >= 2 && (s === 7 || s === 15)){
+        // 32nd-note roll burst
+        for(let k=0;k<4;k++) this.noise({bus:this.musicBus, dur:0.014, vol:0.030, ffreq:10000, ftype:'highpass', time:t + k*0.035});
+      }
+    } else {
+      if(s % 2 === 0) this.noise({bus:this.musicBus, dur:0.022, vol:0.050, ffreq:8000, ftype:'highpass', time:t});
+      if(inten >= 1 && s % 4 === 3) this.noise({bus:this.musicBus, dur:0.016, vol:0.034, ffreq:9500, ftype:'highpass', time:t});
+    }
+    if(mus.openHat && mus.openHat.indexOf(s) !== -1){
+      this.noise({bus:this.musicBus, dur:0.16, vol:0.070, ffreq:6500, ftype:'highpass', time:t});
+    }
+
+    /* --- dark detuned stabs --- */
+    if(mus.stab && mus.stab.indexOf(s) !== -1){
+      const n = root + iv[2];
+      this.tone({freq:this.mf(n),     dur:0.22, type:'sawtooth', vol:0.075, time:t});
+      this.tone({freq:this.mf(n)*0.994, dur:0.22, type:'sawtooth', vol:0.065, time:t});
+      this.tone({freq:this.mf(n+12),  dur:0.18, type:'square',   vol:0.030, time:t});
+    }
+
+    /* --- sparse melodic lead, appears as the run heats up --- */
+    if(inten >= 1 && mus.lead && mus.lead.indexOf(s) !== -1){
+      const seq = mus.lead.indexOf(s) % iv.length;
+      const n = root + 24 + iv[seq];
+      this.tone({freq:this.mf(n), dur:0.11, type:'triangle', vol:0.085, time:t});
+    }
+    if(inten >= 2 && s === 0){
+      // sub-drop rumble on the one
+      this.tone({freq:this.mf(root-24), slide:this.mf(root-31), dur:0.5, type:'sine', vol:0.16, time:t});
+    }
+  },
+
+  /* Dedicated 808 voice: sine body with fast decay + pitch glide + click */
+  eightOhEight(t, freq, dur){
+    if(!this.ctx) return;
+    const osc = this.ctx.createOscillator();
+    const g = this.ctx.createGain();
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(freq * 2.2, t);
+    osc.frequency.exponentialRampToValueAtTime(Math.max(28, freq), t + 0.055);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(0.62, t + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    osc.connect(g); g.connect(this.musicBus);
+    osc.start(t); osc.stop(t + dur + 0.05);
+    // attack click
+    this.noise({bus:this.musicBus, dur:0.012, vol:0.09, ffreq:2200, ftype:'lowpass', time:t});
   },
 
   /* ---- SFX ---- */
@@ -1041,6 +1134,9 @@ function startLevel(){
   enemies = []; ebullets = [];
   boss = null;
   AU.bossMode = false;
+  // Every level brings a new track: swap the theme as the warp begins
+  AU.setTheme(LEVELS[Math.min(level, LEVELS.length)-1].music);
+  AU.warpT = 1;
   warpT = 1.0;
   AU.warpWhoosh();
   if(gameMode === 'rush'){
